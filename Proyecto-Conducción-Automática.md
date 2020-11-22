@@ -1,6 +1,7 @@
 Conducción automática
 ========
 ##### Grupo:2
+##### Módulo Interdisciplinario CD2201-9
 
 ##### Integrantes            
 - Tamara Han                
@@ -10,3 +11,5 @@ Conducción automática
 ##### Tutores
 - Christopher Gomez
 - Enzo Bassano
+
+Este proyecto busca
