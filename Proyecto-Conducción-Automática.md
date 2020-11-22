@@ -12,3 +12,7 @@ Grupo 2
 - Enzo Bassano
 
 Este proyecto busca que el duckiebot aprenda a conducir autónomamente por aprendizaje reforzado. Para ello como grupo debimos aprender conceptos de Reinforcement Learning, ya sea implementar algoritmos, entrenar redes neuronales, el uso librerías nuevas, etc. Todo esto evidenciado a lo largo de esta Wiki.
+
+##### Lenguajes utilizados
+-Python 
+
