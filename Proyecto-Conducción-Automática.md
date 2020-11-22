@@ -11,4 +11,4 @@ Grupo 2
 - Christopher Gomez
 - Enzo Bassano
 
-Este proyecto busca
+Este proyecto busca bla bla bla
