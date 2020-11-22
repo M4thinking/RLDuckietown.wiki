@@ -2,8 +2,11 @@ Conducción automática
 ========
 ##### Grupo:2
 
-##### Integrantes            ##### Tutores
-- Tamara Han                - Christopher Gomez
-- Sebastián Guzmán          - Enzo Bassano
-- Maximiliano Westerhout                  
-
+##### Integrantes            
+- Tamara Han                
+- Sebastián Guzmán          
+- Maximiliano Westerhout 
+                 
+##### Tutores
+- Christopher Gomez
+- Enzo Bassano
