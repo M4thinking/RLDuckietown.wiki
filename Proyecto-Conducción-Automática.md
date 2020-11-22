@@ -1,6 +1,5 @@
-Conducción automática
+Grupo 2 
 ========
-##### Grupo:2
 ##### Módulo Interdisciplinario CD2201-9
 
 ##### Integrantes            
