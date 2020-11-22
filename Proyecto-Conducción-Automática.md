@@ -11,4 +11,4 @@ Grupo 2
 - Christopher Gomez
 - Enzo Bassano
 
-Este proyecto busca bla bla bla
+Este proyecto busca que el duckiebot aprenda a conducir autónomamente por aprendizaje reforzado. 
