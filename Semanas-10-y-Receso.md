@@ -1,3 +1,5 @@
+# SEMANA 10
+
 #### ¿Qué hicimos la semana pasada?
 Se fijaron las fechas importantes para entrega de avances, primer prototipo, bitácoras, entrega final y presentación final. Se repasó en el concepto de aprendizaje reforzado visto en anteriores capacitaciones y se aterrizó esta idea a nuestro proyecto de aprendizaje reforzado para la conducción autónoma.
 
@@ -12,9 +14,13 @@ Organizaremos el trabajo próximo con la aplicación **Trello** e instalaremos l
 
 #### Trabajos realizados
 
-La semana pasada realizamos nuestra primera capacitación con Cristopher Gomez, en la cual tratamos los temas de redes neuronales convolucionales y cómo implementarlas con las librerías de **TensorFlow** y **Keras** en python.
+El 15/11 realizamos nuestra primera capacitación con Cristopher Gomez, en la cual tratamos los temas de redes neuronales convolucionales y cómo implementarlas con las librerías de **TensorFlow** y **Keras** en python. 
 
 #### Fechas específicas de trabajo
 - 22/11 (semana de receso)
+
+# SEMANA RECESO
+
+
 
 
