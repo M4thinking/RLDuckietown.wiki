@@ -1,0 +1,22 @@
+# SEMANA 11
+
+#### Previo al código
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Vimos una serie de videos explicativos sobre redes neuronales convolucionales para tener una mejor idea de como implementar el código en nuestro caso en particular. Donde entendimos que el vector de salida de la red debía estar expresado en un array de 1xn. 
+
+#### Momento sin corbata
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Subimos todo el repositorio a Google Drive para poder usar los módulos en Google Colab con el potencial de una GPU para correr la red neuronal y no consumir la RAM de nuestros computadores. Modificamos las tareas en proceso en Trello y generamos un nuevo Doodle para asignar la próxima reunión.
+
+#### The real working process
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Creamos un diccionario para definir cada movimiento del duckiebot en una sola variable, conviertiendo el vector de posibles salidas de 2x7 a 1x7, lo que permitío correr **por primera vez** y de buena manera la red. Luego de esto, creamos un nuevo módulo llamado _autoduck.py_ que tiene como propósito probar la funcionalidad de la red sobre el ambiente virtual de Duckietown.
+
+
+#### Dificultades
+* Una vez creada la arquitectura de la red neuronal, el problema que se presentó fue que la red no corría con las dimensiones correctas todos los vectores de entrada y salida en las diferentes capas. Probando cambiando el parametro de **categorical_crossentropy** a **sparse_categorical_crossentropy**, tambien probamos sin cambiar los vectores a 'float32', cambiamos las dimensiones con una función **right_levels** para transformar un vector de velocidades al correcto de una sola fila. Finalmente, para solucionar el problema creamos este diccionario de velocidades donde a cada velocidad se le asigno un numero entre 0 y 6.
+* Otra dificultad que se presento, es que la red presentaba un rendimiento bajo el esperado tanto en procesamiento como en resultados. El "accuracy" era del 60% aproximadamente con 200 imagenes y al querer subir el numero de imagenes, la red tomaba demasiado tiempo en aprender las imagenes.
+* No sabiamos donde estaba guardado el obs, el key para relacionarlo con el action y los pasos intermedios que debiamos modificar para instalar a la red en vez de al usuario en el proceso de conducción del duckiebot.
+
+#### Trabajos para la próxima reunión
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Comenzar a modificar autoduck para que la red pueda ejecutar los comandos por cuenta propia y mejorar el rendimiento de la red neuronal con grandes volumenes de imagenes.
+
+
+***
