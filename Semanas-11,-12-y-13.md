@@ -9,14 +9,31 @@
 #### The real working process
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Creamos un diccionario para definir cada movimiento del duckiebot en una sola variable, conviertiendo el vector de posibles salidas de 2x7 a 1x7, lo que permitío correr **por primera vez** y de buena manera la red. Luego de esto, creamos un nuevo módulo llamado _autoduck.py_ que tiene como propósito probar la funcionalidad de la red sobre el ambiente virtual de Duckietown.
 
-
 #### Dificultades
 * Una vez creada la arquitectura de la red neuronal, el problema que se presentó fue que la red no corría con las dimensiones correctas todos los vectores de entrada y salida en las diferentes capas. Probando cambiando el parametro de **categorical_crossentropy** a **sparse_categorical_crossentropy**, tambien probamos sin cambiar los vectores a 'float32', cambiamos las dimensiones con una función **right_levels** para transformar un vector de velocidades al correcto de una sola fila. Finalmente, para solucionar el problema creamos este diccionario de velocidades donde a cada velocidad se le asigno un numero entre 0 y 6.
 * Otra dificultad que se presento, es que la red presentaba un rendimiento bajo el esperado tanto en procesamiento como en resultados. El "accuracy" era del 60% aproximadamente con 200 imagenes y al querer subir el numero de imagenes, la red tomaba demasiado tiempo en aprender las imagenes.
 * No sabiamos donde estaba guardado el obs, el key para relacionarlo con el action y los pasos intermedios que debiamos modificar para instalar a la red en vez de al usuario en el proceso de conducción del duckiebot.
 
 #### Trabajos para la próxima reunión
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Comenzar a modificar autoduck para que la red pueda ejecutar los comandos por cuenta propia y mejorar el rendimiento de la red neuronal con grandes volumenes de imagenes.
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Comenzar a modificar autoduck.py para que la red pueda ejecutar los comandos por cuenta propia y mejorar el rendimiento de la red neuronal con grandes volúmenes de imágenes.
 
 ***
+
+# SEMANA 12
+
+#### Previo al código
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+
+#### Momento sin corbata
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+
+#### The real working process
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Entrenamos el modelo con 5000 imágenes y sus respectivas velocidades y lo guardamos en formato _h5_. Completamos autoduck.py agregando la función argmax para que el simulador pueda utilizar los datos de la red y así moverse autónomamente, de modo que pudimos comenzar a hacer pruebas de la red neuronal y nos dimos cuenta de que debíamos eliminar algunas clases no representativas en la conducción. Por lo tanto, modificamos el diccionario de velocidades que estaba mal planteado dentro del programa, eliminando "quedarse parado" y "retroceder".
+
+#### Dificultades
+* Cuando intentamos correr el autoduck, hubo problemas con TensorFlow porque las dimensiones de la imagen de entrada eran distintas a las del modelo. Eso lo arreglamos con la función resized. 
+* Al correr el autoduck, el duckiebot condujo solamente hacia atrás. Para arreglarlo, modificamos tanto el diccionario, como el recorder para que no se guarden las imágenes y velocidades cuando el duckiebot esté parado o retroceda. 
+
+#### Trabajos para la próxima reunión
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+
