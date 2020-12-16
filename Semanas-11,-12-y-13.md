@@ -22,18 +22,20 @@
 # SEMANA 12
 
 #### Previo al código
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Corrimos el recorder y guardamos 5000 imágenes del simulador mientras conducíamos para poder usar en la red y así entrenar el modelo. 
 
 #### Momento sin corbata
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Seguimos los procedimientos que ya habíamos establecido (hacer un Doodle y modificar el Trello), organizándonos con fechas para seguir con el proyecto. Además, avanzamos en la bitácora 2.
 
 #### The real working process
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Entrenamos el modelo con 5000 imágenes y sus respectivas velocidades y lo guardamos en formato _h5_. Completamos autoduck.py agregando la función argmax para que el simulador pueda utilizar los datos de la red y así moverse autónomamente, de modo que pudimos comenzar a hacer pruebas de la red neuronal y nos dimos cuenta de que debíamos eliminar algunas clases no representativas en la conducción. Por lo tanto, modificamos el diccionario de velocidades que estaba mal planteado dentro del programa, eliminando "quedarse parado" y "retroceder".
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Volvimos a correr el simulador sin las velocidades ya eliminadas y el duckiebot manejaba hacia adelante y hacia los lados pero generaba un movimiento constante correspondiente a las teclas "a" y "d" tratando de ajustarse al camino. Por lo tanto, siguiendo el mismo procedimiento de antes, eliminamos los movimientos sin velocidad lineal (teclas a y d). Ya finalizado el día logramos ejecutar nuevamente la red y el simulador, lo que resultó en que el duckiebot se movía autónomamente de buena manera. Aún así debemos corregir ciertos errores para que el duckiebot se mueva de la manera más perfecta posible. 
+
 #### Dificultades
 * Cuando intentamos correr el autoduck, hubo problemas con TensorFlow porque las dimensiones de la imagen de entrada eran distintas a las del modelo. Eso lo arreglamos con la función resized. 
-* Al correr el autoduck, el duckiebot condujo solamente hacia atrás. Para arreglarlo, modificamos tanto el diccionario, como el recorder para que no se guarden las imágenes y velocidades cuando el duckiebot esté parado o retroceda. 
+* Al correr el autoduck, nos dimos cuenta de que no necesitábamos todas las variables de velocidad para que el duckiebot conduzca de manera correcta. Para arreglarlo, modificamos tanto el diccionario, como el recorder para que no se guarden las imágenes y velocidades que no corresponden a los movimientos necesarios.  
 
 #### Trabajos para la próxima reunión
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Perfeccionar la conducción del duckiebot.
 
