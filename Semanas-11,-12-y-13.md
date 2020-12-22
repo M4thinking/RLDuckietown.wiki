@@ -44,5 +44,5 @@
 # SEMANA 13
 
 #### Semana actual
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Hasta la fecha seguimos trabajando en perfeccionar la conducción, hemos probado a lo menos 15 modelos distintos, obteniendo resultados muy diversos en cada una de ellos. Seguimos buscando encontrar el optimo de los procesos, ya sea la densidad de las capas, el numero de fotos, los parámetros de conducción ,etc. Esperamos poder esta semana culminar con las pruebas preliminares, para comenzar el desarrollo del informe seguido con la presentación. Previo a la ultima clase del semestre hemos recibido varios feedbacks de Christopher nuestro tutor, los cuales observaremos y aplicaremos el futuro día miércoles.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Hasta la fecha seguimos trabajando en perfeccionar la conducción, hemos probado a lo menos 15 modelos distintos, obteniendo resultados muy diversos en cada uno de ellos. Seguimos buscando encontrar el optimo de los procesos, ya sea la densidad de las capas, el numero de fotos, los parámetros de conducción ,etc. Esperamos poder esta semana culminar con las pruebas preliminares, para comenzar el desarrollo del informe seguido con la presentación. Previo a la ultima clase del semestre hemos recibido varios feedbacks de Christopher nuestro tutor, los cuales observaremos y aplicaremos el futuro día miércoles.
 
