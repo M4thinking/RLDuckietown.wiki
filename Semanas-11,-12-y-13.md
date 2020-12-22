@@ -39,3 +39,10 @@
 #### Trabajos para la próxima reunión
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Perfeccionar la conducción del duckiebot.
 
+***
+
+# SEMANA 13
+
+#### Semana actual
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Por el momento seguimos trabajando en perfeccionar la conducción, hasta el momento hemos probado a lo meno 15 redes distintas, obteniendo resultados muy diversos en cada una de ellas. Seguimos buscando encontrar el optimo de los procesos, ya sea la densidad de las capas, el numero de fotos, los parámetros de conducción ,etc. Esperamos poder esta semana culminar con las pruebas preliminares, para comenzar el desarrollo del informe y de la presentación.
+
